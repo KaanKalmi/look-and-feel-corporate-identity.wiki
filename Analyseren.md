@@ -44,3 +44,22 @@ Voor de forms hebben we ervoor gekozen voor moderne met een witte achtergrond. D
 
 ***
 
+## Feedback op vorige sprint:
+
+* SDG’s en pagina van top 5 leveranciers, customers etc.(?)
+
+* Invullen: 1 tot 5 score – daarna SDG’s
+
+* Interaction design – flow chart aanmaken. Welke stappen worden er gemaakt door de gebruiker.
+
+* Openingsscherm > Stakeholders uitleg scherm > Per stakeholder een lijst van belangrijke klanten > (per klant of leverancier per SDG een score opgeven. (Anna)
+
+* 1 onderdeel helemaal goed uitwerken in plaats van meerdere onderdelen maar minder goede uitwerking.
+
+* Geen prototype met alle functies! Je moet 1 onderdeel perfect uitwerken.
+
+* Geen inlog of registreer uitwerken.
+
+* het zou beter zijn als ik 1 component of 2 componenten van de site volledig had uitgewerkt inplaats van alles, want nu is het een beetje slechter dan verwacht.
+
+* de calculator page was niet zoals het hoorde, ik moest een schaal van 1 tot en met 5 doen en niet een ja of nee.
