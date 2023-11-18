@@ -1,3 +1,5 @@
+## De opdracht
+
 ### Corporate identity
 
 Ontwerp en maak voor een opdrachtgever een component of website op basis van een bestaande huisstijl
@@ -13,7 +15,7 @@ Je leert hoe onderdelen van een website op basis van een bestaande huisstijl maa
 
 ***
 
-### Definition of done
+## Definition of done
 
 Focus sprint 4 - De focus van deze sprint ligt op het toepassen van een huisstijl en het maken van formulieren.
 
