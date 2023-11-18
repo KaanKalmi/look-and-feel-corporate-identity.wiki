@@ -12,6 +12,8 @@ Text kleur : **#ECF8F8**
 
 Accent kleur : **#FB8B24**
 
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/a385463a-4e6e-4014-b565-a6a3e91cd617)
+
 ### Typografie
 
 We hebben gekozen voor de font Halton, sans-serif om een clean, modern look te geven aan onze tekst 
@@ -38,3 +40,7 @@ Hover: filter: brightness(120%); Active: filter: brightness(80%); Disabled: opac
 Voor de forms hebben we ervoor gekozen voor moderne met een witte achtergrond. De active state heeft een paarse border.
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/67915f69-1f73-400f-b0c5-ea0788ca82dc)
+
+
+***
+
