@@ -1,3 +1,9 @@
+## Waar ik aan werk tijdens deze sprint:
+
+Ik ga werken aan 1 pagina van de site, en die dan zo perfect mogelijk uitwerken volgens de opdrachtgevers visie.
+
+***
+
 ## Styleguide
 
 ### Kleuren:
