@@ -10,6 +10,9 @@ Deze leertaak hoort bij sprint 4 Look and Feel. Dit is een opdracht die je indiv
 
 Je leert hoe onderdelen van een website op basis van een bestaande huisstijl maakt.
 
+
+***
+
 ### Definition of done
 
 Focus sprint 4 - De focus van deze sprint ligt op het toepassen van een huisstijl en het maken van formulieren.
