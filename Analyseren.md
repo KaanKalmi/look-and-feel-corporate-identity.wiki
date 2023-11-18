@@ -58,7 +58,7 @@ Voor de forms hebben we ervoor gekozen voor moderne met een witte achtergrond. D
 
 * Interaction design – flow chart aanmaken. Welke stappen worden er gemaakt door de gebruiker.
 
-* Openingsscherm > Stakeholders uitleg scherm > Per stakeholder een lijst van belangrijke klanten > (per klant of leverancier per SDG een score opgeven. (Anna)
+* Openingsscherm > Stakeholders uitleg scherm > Per stakeholder een lijst van belangrijke klanten > (per klant of leverancier per SDG een score opgeven. 
 
 * 1 onderdeel helemaal goed uitwerken in plaats van meerdere onderdelen maar minder goede uitwerking.
 
