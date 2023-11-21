@@ -28,3 +28,11 @@ Focus sprint 4 - De focus van deze sprint ligt op het toepassen van een huisstij
 *  je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
 
 *  de website op Github staat en een live url heeft
+
+**CUSTOM PROPERTIES**
+
+*  custom properties gebruikt voor veelvoorkomden waardes
+
+*  code conventies hebt toegepast en dit hebt gedocumenteerd in de wiki van de leertaak
+
+*  een duidelijke structuur hebt toegepast in jouw CSS bestand(en) en dit hebt gedocumenteerd in de wiki van de leertaak
