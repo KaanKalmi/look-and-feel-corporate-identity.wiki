@@ -13,7 +13,7 @@ html {
 }
 ```
 
-### code conventies:
+### Code conventies:
 
 ### CSS Structuur:
 
