@@ -1,4 +1,4 @@
-### Custom properties voor veel gebruikte waarden:
+## Custom properties voor veel gebruikte waarden:
 
 ```css
 html {
@@ -15,8 +15,32 @@ html {
 }
 ```
 
-### Code conventies:
+## Code conventies:
 
-### CSS Structuur:
+### HTML Conventions:
+
+* Indent using 1 tab at a time. 
+
+* Do not use capital letters in tag.
+
+* Always use valid/semantic HTML.
+
+* Provide fallbacks for multimedia. 
+
+* Use a new line for every block-level element in HTML.
+
+* For inline-level elements put them on the same line as the content/elements.
+
+### CSS Conventions:
+
+* Use increments of .25 whenever the EM value is being used.
+
+* Use a max-width of 75ch on sentences.
+
+* Always use lower case letters and seperate words with - when naming.
+
+* Use different CSS files for every component e.g. header, main etc.
+
+## CSS Structuur:
 
 Ik heb per component een aparte CSS bestand aangemaakt en geïmporteert naar [style.css](https://github.com/KaanKalmi/look-and-feel-corporate-identity/blob/main/styles/style.css). Ook heb ik geprobeerd om de CSS structuur zo dry mogelijk te houden.
