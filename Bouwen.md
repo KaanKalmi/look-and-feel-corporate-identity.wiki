@@ -14,6 +14,7 @@ html {
     --chubby:600;
 }
 ```
+de kleuren zijn aangegeven met -color erachter, de radiussen zijn aangegevn met -radius erachter. Ook heb ik ervoor gekozen om --title te gebruiken voor titels zodat de letters capitalized zijn, fat en chubby zijn er voor font-weight, 600 voor paragrafen en belangrijke pop up teksten (denk aan alerts), 800 is voor titels.
 
 ## Code conventies:
 
