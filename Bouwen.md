@@ -41,6 +41,8 @@ html {
 
 * Use different CSS files for every component e.g. header, main etc.
 
+* Provide fallbacks for fonts.
+
 ## CSS Structuur:
 
-Ik heb per component een aparte CSS bestand aangemaakt en geïmporteert naar [style.css](https://github.com/KaanKalmi/look-and-feel-corporate-identity/blob/main/styles/style.css). Ook heb ik geprobeerd om de CSS structuur zo dry mogelijk te houden.
+Ik heb per component een aparte CSS bestand aangemaakt en geïmporteerd naar [style.css](https://github.com/KaanKalmi/look-and-feel-corporate-identity/blob/main/styles/style.css). Ook heb ik geprobeerd om de CSS structuur zo dry mogelijk te houden.
