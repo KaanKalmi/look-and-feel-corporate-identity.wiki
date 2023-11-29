@@ -13,3 +13,6 @@
 ### Schetsen:
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/cbed64ee-7afa-4484-8524-ff07af73af4e)
+
+
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/697c214a-0951-4b98-b988-7be303c93866)
