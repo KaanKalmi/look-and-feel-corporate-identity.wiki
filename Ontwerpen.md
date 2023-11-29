@@ -10,9 +10,15 @@
 
 # [Website design](https://www.figma.com/file/GdGIb0PPTQIc4WAjKWZ5Do/crossmarx-design?type=design&node-id=0-1&mode=design&t=PlfnucFLUdBDEBRq-0)
 
-### Schetsen:
+**Homepage**
 
-![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/cbed64ee-7afa-4484-8524-ff07af73af4e)
+![Schermafbeelding 2023-11-29 213509](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/924c1bd2-6772-4022-862e-b856f2230f0a)
 
+**Explanation page**
 
-![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/697c214a-0951-4b98-b988-7be303c93866)
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/98e0ebb2-d909-467b-8f15-73a790af9e1e)
+
+**Stakeholders page**
+
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/a9386222-cf2f-40f8-9a07-ffd777debe28)
+
