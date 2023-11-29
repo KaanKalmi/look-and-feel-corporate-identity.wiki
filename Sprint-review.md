@@ -12,6 +12,7 @@
 
 **Stakeholder pagina:**
 
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/b635b907-f404-4a01-9903-390fa64a488f)
 
 ### De live website **niet kunnen redden voor sprint review**:
 
