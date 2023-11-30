@@ -44,6 +44,10 @@
 
 * Het eerste idee word veel aangehouden, michel  heeft soms het gevoel dat hij dat teveel doet we mogen best aangeven als we denken dat we een beter idee hebben dan dat.
 
+* Maak een wireflow.
+
+* Michel zit vast aan het 1e idee, ben je er niet mee eens dan moeten we het laten weten!
+
 ### Uitleg voor bewijslast 
 
 * Wat heb je met de feedback gedaan die je hebt
@@ -55,6 +59,3 @@ Ik heb d.m.v van michels feedback veel meer inzicht op wat er nou precies gevraa
 * Waarom is dit goede bewijslast?.
 
 Omdat ik hier de volledige sprint review in heb gezet met mijn design/site erbij, ook heb ik beschreven wat ik hiermee ga doen voor de volgende sprint.
-* Maak een wireflow.
-
-* Michel zit vast aan het 1e idee, ben je er niet mee eens dan moeten we het laten weten!
