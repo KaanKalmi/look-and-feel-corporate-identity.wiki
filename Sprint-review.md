@@ -20,9 +20,24 @@
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/cb94e453-1186-40f4-bb77-15bd3eaabaaa)
 
-**Uitleg pagina NIET GERED:**
+**Uitleg pagina NIET GERED VOOR SPRINT REVIEW:**
 
-![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/369ab5f3-0580-4efe-9dd8-f869d2ebce39)
+MOET NOG FOTO IN
 
 ### Feedback Michel:
 
+* De lettertype moet niet te speels zijn
+
+* Je moet binnenin je stakeholders kijken naar klanten en leveranciers daar noem je pas namen op, de employees werk je dus niet uit individueel maar gegroepeert.
+
+* Structuur word een beetje gemist. Het moet gegroepeert zijn en vervolgens moet je het kunnen analyseren 
+
+* Als je een calculator maakt, maak het werkelijk per stakeholder het moet geen spelletje zijn!
+
+* Als je een calculator maakt, nogmaals houd het dan zo individueel mogelijk dit past namelijk ook meer bij DATA ANALYST dan bij ons!
+
+* Optie van specifieke klanten moet je hebben in de flowchart!
+
+* Je tool moet maar 1 keer gebruikt worden anders word het teveel
+
+* 
