@@ -10,6 +10,10 @@
 
 # [Website design](https://www.figma.com/file/GdGIb0PPTQIc4WAjKWZ5Do/crossmarx-design?type=design&node-id=0-1&mode=design&t=PlfnucFLUdBDEBRq-0)
 
+**Het concept**
+
+Het concept dat ik bedacht heb is om een soort overview website te maken waarbij je uitleg krijgt over hoe alles te werk gaat en wat alles betekent, daarna krijg je de scores te zien van jouw stakeholders (gegroepeert). Vervolgens zou je opnieuw kunnen berekenen wat de score is van je stakeholders en zou je ook nog is je top 5 klanten of leveranciers kunnen bekijken en hun individueel nog analyseren. 
+
 **Homepage**
 
 ![Schermafbeelding 2023-11-29 213509](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/924c1bd2-6772-4022-862e-b856f2230f0a)
