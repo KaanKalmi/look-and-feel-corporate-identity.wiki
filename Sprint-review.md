@@ -40,4 +40,7 @@ MOET NOG FOTO IN
 
 * Je tool moet maar 1 keer gebruikt worden anders word het teveel
 
-* 
+* De clients en suppliers moeten individueel uitgewerkt worden later on, en dan daar per sdg aangeven en invullen.
+
+* Het eerste idee word veel aangehouden, michel  heeft soms het gevoel dat hij dat teveel doet we mogen best aangeven als we denken dat we een beter idee hebben dan dat.
+
