@@ -10,9 +10,13 @@ Het concept dat ik bedacht heb is om een soort overview website te maken waarbij
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/7c7cfc10-243e-42b2-bf67-ef5db75049a6)
 
+Dit is wat je als eerst ziet zodra je klikt op de website en zie je dus ook waarom het handig is om de handprint/footprint calculator te gebruiken.
+
 **Uitleg pagina:**
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/52429adb-1571-4b61-9ab1-dec392f914ec)
+
+Hier krijg je uitleg over alle 5 stakeholders, wat ze betekenen, wie ze zijn etc.
 
 **Stakeholder pagina:**
 
