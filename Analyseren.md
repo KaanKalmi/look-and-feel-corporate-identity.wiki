@@ -1,6 +1,18 @@
 ## Waar ik aan werk tijdens deze sprint:
 
-Ik ga werken aan 1 pagina van de site, en die dan zo perfect mogelijk uitwerken volgens de opdrachtgevers visie.
+* Aan welke user story heb je gewerkt?
+
+Ik heb gewerkt aan de User story: 
+
+Ik wil als nieuwe klant bij de handprint/footprint calculator weten hoe en wat alles werkt (HINT: denk aan uitleg stakeholders, SDG`s etc)
+
+* In hoeverre voldoet de door jou gemaakte website aan de huisstijl?
+
+Best veel eigenlijk, ik heb dezelfde kleuren gebruikt, font en button styles.
+
+* Waarom is dit goede bewijslast?
+
+Ik vind dat het goede bewijslast is omdat ik zijn vraag heb geprobeerd te analyseren en hierbij de aangeboden richting heb gebruikt om alles op te lossen wat betreft de taken. 
 
 ***
 
