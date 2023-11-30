@@ -5,6 +5,7 @@
 **Concept**
 
 Het concept dat ik bedacht heb is om een soort overview website te maken waarbij je uitleg krijgt over hoe alles te werk gaat en wat alles betekent, daarna krijg je de scores te zien van jouw stakeholders (gegroepeerd). Vervolgens zou je opnieuw kunnen berekenen wat de score is van je stakeholders en zou je ook nog is je top 5 klanten of leveranciers kunnen bekijken en hun individueel nog analyseren. 
+
 **Homepage:**
 
 ![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/7c7cfc10-243e-42b2-bf67-ef5db75049a6)
