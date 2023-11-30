@@ -1,10 +1,10 @@
-## Waar ik aan werk tijdens deze sprint:
+## Waar ik aan heb gewerkt tijdens deze sprint:
 
 * Aan welke user story heb je gewerkt?
 
 Ik heb gewerkt aan de User story: 
 
-Ik wil als nieuwe klant bij de handprint/footprint calculator weten hoe en wat alles werkt (HINT: denk aan uitleg stakeholders, SDG`s etc)
+_Ik wil als nieuwe klant bij de handprint/footprint calculator weten hoe en wat alles werkt (HINT: denk aan uitleg stakeholders, SDG`s etc)_
 
 * In hoeverre voldoet de door jou gemaakte website aan de huisstijl?
 
