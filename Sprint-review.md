@@ -22,7 +22,7 @@
 
 **Uitleg pagina NIET GERED VOOR SPRINT REVIEW:**
 
-MOET NOG FOTO IN
+![image](https://github.com/KaanKalmi/look-and-feel-corporate-identity/assets/144000125/e6a1131b-fed5-48a6-adb3-ce846f5dec38)
 
 ### Feedback Michel:
 
