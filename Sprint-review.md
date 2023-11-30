@@ -44,3 +44,6 @@ MOET NOG FOTO IN
 
 * Het eerste idee word veel aangehouden, michel  heeft soms het gevoel dat hij dat teveel doet we mogen best aangeven als we denken dat we een beter idee hebben dan dat.
 
+* Maak een wireflow.
+
+* Michel zit vast aan het 1e idee, ben je er niet mee eens dan moeten we het laten weten!
